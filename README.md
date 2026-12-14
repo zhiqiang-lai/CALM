@@ -65,6 +65,19 @@ mixed_causal_direction(X, Y, n_bins=None) -> str
 └── README.md
 ```
 
+## Citation
+
+If you find this code useful, please cite our paper:
+
+```bibtex
+@inproceedings{zeng2027beyond,
+  title={Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data},
+  author={Zeng, Yan and Lai, Zhiqiang and Zhou, Keli and Liu, Furan and Xie, Feng},
+  booktitle={AAAI},
+  year={2027}
+}
+```
+
 ## License
 
 This project is released under the MIT License.
